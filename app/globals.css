@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin:0; background: radial-gradient(circle at 12% 5%, #e0f2fe 0, transparent 32%), radial-gradient(circle at 90% 15%, #d1fae5 0, transparent 30%), #f6f8fc; color:#14213d; }
+.glass { background:rgba(255,255,255,.76); border:1px solid rgba(255,255,255,.8); box-shadow:0 12px 40px rgba(20,33,61,.08); backdrop-filter:blur(18px); }
+.dark body { background:radial-gradient(circle at 12% 5%,#172554 0,transparent 32%),#08111f; color:#eef4ff; }
+.dark .glass { background:rgba(15,28,48,.82); border-color:rgba(148,163,184,.18); }
+.dark .surface { background:#122139; color:#eef4ff; border-color:#2b3b53; }
+.dark .muted { color:#b9c7dc; }
+.reading-mode { font-family:Arial, sans-serif; letter-spacing:.045em; line-height:2; }
+.reading-cream { background:#fff5dc !important; color:#352b1d !important; }
+.reading-large { font-size:1.15rem; line-height:2.05; letter-spacing:.06em; }
+.flashcard { transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.7,.2,1); }
+.flashcard.flipped { transform:rotateY(180deg); }
+.card-face { backface-visibility:hidden; }
+.card-back { transform:rotateY(180deg); }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline:3px solid #0f766e; outline-offset:3px; }
